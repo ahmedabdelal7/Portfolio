@@ -433,11 +433,12 @@ footer p {
 
 /* Extra Small Devices - Mobile */
 @media (max-width: 575.98px) {
-  header #logo {
-    font-size: 20px;
+  #home #logo {
+    font-size: 18px;
   }
   header .navbar nav {
     flex-direction: column;
+    padding: 0.6rem 2rem;
   }
   header .navbar nav ul {
     margin-top: 5px;
@@ -448,22 +449,22 @@ footer p {
   }
   header .header-content {
     grid-template-columns: 1fr;
+    padding: 7rem 2rem 0;
   }
   header .header-content .content-text {
-    margin-top: 3rem;
     margin-bottom: 1rem;
   }
   header .header-content .content-text p > span {
     font-size: 18px;
   }
   header .header-content .content-text h1 {
-    font-size: 35px;
+    font-size: 32px;
   }
   header .header-content .social {
     margin: 1rem 0px 1.5rem;
   }
   header .header-content img {
-    max-width: 250px;
+    max-width: 225px;
     margin: auto;
   }
 
@@ -507,17 +508,21 @@ footer p {
 
 /* Small Devices - Landscape Phones */
 @media (min-width: 576px) {
+    #home #logo {
+    font-size: 20px;
+  }
   header .navbar nav {
     flex-direction: column;
+      padding: 0.7rem 2rem;
   }
   header .navbar nav ul {
     margin-top: 10px;
   }
   header .header-content {
     grid-template-columns: 1fr;
+    padding: 7rem 2rem 0;
   }
   header .header-content .content-text {
-    margin-top: 3rem;
     margin-bottom: 1.5rem;
   }
   header .header-content .content-text h1 {
@@ -562,18 +567,14 @@ footer p {
 
 /* Medium Devices - Tablets */
 @media (min-width: 768px) {
+    #home #logo {
+    font-size: 22px;
+  }
   header .navbar nav {
     flex-direction: column;
   }
-  header .navbar nav ul {
-    margin-top: 15px;
-  }
   header .header-content {
     grid-template-columns: 1fr;
-  }
-  header .header-content .content-text {
-    margin-top: 3rem;
-    margin-bottom: 1.5rem;
   }
   header .header-content .content-text h1 {
     font-size: 45px;
@@ -626,7 +627,6 @@ footer p {
 
 /* Large Devices - Laptops */
 @media (min-width: 992px) {
-
   header .navbar nav {
     flex-direction: row;
     padding: 1rem 3rem;
@@ -648,8 +648,8 @@ footer p {
     font-size: 55px;
   }
   header .header-content .social {
-  margin: 1rem 0px 2rem;
-}
+    margin: 1rem 0px 2rem;
+  }
   header .header-content img {
     max-width: 360px;
     margin: auto;
@@ -696,8 +696,7 @@ footer p {
 
 /* Extra Large Devices - Desktops */
 @media (min-width: 1200px) {
-  #home{
-    
+  #home {
   }
   /* .container {
     padding: 2.5rem;
