@@ -70,7 +70,8 @@ a {
 /* header start */
 header {
   background-color: var(--bg-primary);
-  height: 100vh;
+  height: 100vh ;
+  min-height: 620px;
 }
 header .navbar {
   background-color: #fff;
@@ -433,6 +434,7 @@ footer p {
 
 /* Extra Small Devices - Mobile */
 @media (max-width: 575.98px) {
+
   #home #logo {
     font-size: 18px;
   }
