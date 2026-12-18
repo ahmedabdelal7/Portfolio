@@ -431,22 +431,20 @@ footer p {
 
 /* Responsive */
 
-/* Extra small devices (phones, 600px and down) */
-@media only screen and (max-width: 600px) {
-  #home #logo {
+/* Extra Small Devices - Mobile */
+@media (max-width: 575.98px) {
+  header #logo {
     font-size: 20px;
-  }
-  header .navbar nav ul a {
-    font-size: 14px;
   }
   header .navbar nav {
     flex-direction: column;
   }
   header .navbar nav ul {
-    margin-top: 15px;
+    margin-top: 5px;
   }
   header .navbar nav ul a {
     margin: 0 8px;
+    font-size: 14px;
   }
   header .header-content {
     grid-template-columns: 1fr;
@@ -456,7 +454,6 @@ footer p {
     margin-bottom: 1rem;
   }
   header .header-content .content-text p > span {
-    font-weight: 700;
     font-size: 18px;
   }
   header .header-content .content-text h1 {
@@ -467,7 +464,6 @@ footer p {
   }
   header .header-content img {
     max-width: 250px;
-
     margin: auto;
   }
 
@@ -489,7 +485,7 @@ footer p {
     grid-template-columns: 1fr;
   }
   #about .about-content .col-1 h3 {
-    font-size: 22px;
+    font-size: 20px;
   }
   #skills .skills-content .row {
     grid-template-columns: repeat(1, 1fr);
@@ -509,25 +505,26 @@ footer p {
   }
 }
 
-/* Small devices (portrait tablets and large phones, 600px and up) */
-@media only screen and (min-width: 600px) {
+/* Small Devices - Landscape Phones */
+@media (min-width: 576px) {
   header .navbar nav {
     flex-direction: column;
   }
   header .navbar nav ul {
-    margin-top: 15px;
+    margin-top: 10px;
   }
   header .header-content {
     grid-template-columns: 1fr;
   }
   header .header-content .content-text {
     margin-top: 3rem;
+    margin-bottom: 1.5rem;
   }
   header .header-content .content-text h1 {
-    font-size: 48px;
+    font-size: 40px;
   }
   header .header-content img {
-    max-width: 520px;
+    max-width: 300px;
     margin: auto;
   }
 
@@ -555,51 +552,34 @@ footer p {
   }
   #contact .contact-form {
     grid-template-columns: 1fr;
+    padding: 2rem 5rem;
   }
   #contact .contact-form img {
     margin: auto;
-    max-width: 350px;
+    max-width: 300px;
   }
-
 }
 
-/* Medium devices (landscape tablets, 768px and up) */
-@media only screen and (min-width: 768px) {
-#home #logo {
-    font-size: 20px;
-  }
-  header .navbar nav ul a {
-    font-size: 14px;
-  }
+/* Medium Devices - Tablets */
+@media (min-width: 768px) {
   header .navbar nav {
     flex-direction: column;
   }
   header .navbar nav ul {
     margin-top: 15px;
   }
-  header .navbar nav ul a {
-    margin: 0 8px;
-  }
   header .header-content {
     grid-template-columns: 1fr;
   }
   header .header-content .content-text {
     margin-top: 3rem;
-    margin-bottom: 1rem;
-  }
-  header .header-content .content-text p > span {
-    font-weight: 700;
-    font-size: 18px;
+    margin-bottom: 1.5rem;
   }
   header .header-content .content-text h1 {
-    font-size: 35px;
-  }
-  header .header-content .social {
-    margin: 1rem 0px 1.5rem;
+    font-size: 45px;
   }
   header .header-content img {
-    max-width: 250px;
-
+    max-width: 350px;
     margin: auto;
   }
 
@@ -615,36 +595,111 @@ footer p {
   #services h2,
   #portofolio h2,
   #contact h2 {
-    font-size: 28px;
+    font-size: 32px;
   }
   #about .about-content {
     grid-template-columns: 1fr;
   }
   #about .about-content .col-1 h3 {
-    font-size: 22px;
+    font-size: 28px;
   }
   #skills .skills-content .row {
-    grid-template-columns: repeat(1, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
   #services .services-items {
-    grid-template-columns: repeat(1, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
   #portofolio .portofolio-content {
-    grid-template-columns: repeat(1, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
   #contact .contact-form {
     grid-template-columns: 1fr;
   }
   #contact .contact-form img {
     margin: auto;
-    max-width: 250px;
+    max-width: 300px;
+  }
+  #contact .contact-form {
+    padding: 2rem 6rem;
   }
 }
 
-/* Large devices (laptops/desktops, 992px and up) */
-@media only screen and (min-width: 992px) {
+/* Large Devices - Laptops */
+@media (min-width: 992px) {
+
+  header .navbar nav {
+    flex-direction: row;
+    padding: 1rem 3rem;
+  }
+  header .navbar nav ul {
+    margin-top: 0px;
+  }
+  header .header-content {
+    grid-template-columns: 1.5fr 1fr;
+  }
+  header .header-content .content-text {
+    margin-top: 0rem;
+    margin-bottom: 5rem;
+  }
+  header .header-content .content-text p > span {
+    font-size: 20px;
+  }
+  header .header-content .content-text h1 {
+    font-size: 55px;
+  }
+  header .header-content .social {
+  margin: 1rem 0px 2rem;
+}
+  header .header-content img {
+    max-width: 360px;
+    margin: auto;
+  }
+
+  #about,
+  #skills,
+  #services,
+  #portofolio,
+  #contact {
+    padding: 5rem 0;
+  }
+  #about h2,
+  #skills h2,
+  #services h2,
+  #portofolio h2,
+  #contact h2 {
+    font-size: 35px;
+  }
+  #about .about-content {
+    grid-template-columns: 2fr 1fr;
+  }
+  #about .about-content .col-1 h3 {
+    font-size: 28px;
+  }
+  #skills .skills-content .row {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  #services .services-items {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  #portofolio .portofolio-content {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  #contact .contact-form {
+    grid-template-columns: 1fr 1fr;
+    padding: 2rem 3rem;
+  }
+  #contact .contact-form img {
+    margin: auto;
+    max-width: 350px;
+  }
 }
 
-/* Extra large devices (large laptops and desktops, 1200px and up) */
-@media only screen and (min-width: 1200px) {
+/* Extra Large Devices - Desktops */
+@media (min-width: 1200px) {
+  #home{
+    
+  }
+  /* .container {
+    padding: 2.5rem;
+  } */
 }
