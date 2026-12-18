@@ -298,7 +298,7 @@ header .header-content img {
   transform: scale(1.01);
 }
 #services .services-items .item h3 {
-  /* font-size: 15px; */
+  font-size: 16px;
   font-weight: 700;
   color: var(--primary-color);
   margin: 10px 0;
