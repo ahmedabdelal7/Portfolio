@@ -432,7 +432,13 @@ footer p {
 
 /* Responsive */
 
-/* Extra Small Devices - Mobile */
+/* Extra Extra Small Devices - Mobile */
+@media (max-width: 400px) {
+  header .navbar nav ul a {
+    /* margin: 0 8px; */
+    font-size: 14px !important;
+  }
+}
 @media (max-width: 575.98px) {
   #home #logo {
     font-size: 18px;
