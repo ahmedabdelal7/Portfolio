@@ -70,7 +70,7 @@ a {
 /* header start */
 header {
   background-color: var(--bg-primary);
-  height: 100vh ;
+  height: 100vh;
   min-height: 620px;
 }
 header .navbar {
@@ -434,7 +434,6 @@ footer p {
 
 /* Extra Small Devices - Mobile */
 @media (max-width: 575.98px) {
-
   #home #logo {
     font-size: 18px;
   }
@@ -509,12 +508,12 @@ footer p {
 
 /* Small Devices - Landscape Phones */
 @media (min-width: 576px) {
-    #home #logo {
+  #home #logo {
     font-size: 20px;
   }
   header .navbar nav {
     flex-direction: column;
-      padding: 0.7rem 2rem;
+    padding: 0.7rem 2rem;
   }
   header .navbar nav ul {
     margin-top: 10px;
@@ -568,7 +567,7 @@ footer p {
 
 /* Medium Devices - Tablets */
 @media (min-width: 768px) {
-    #home #logo {
+  #home #logo {
     font-size: 22px;
   }
   header .navbar nav {
